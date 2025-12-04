@@ -18,3 +18,5 @@ Imports:
     tidyr,
     tibble,
     rlang
+URL: https://github.com/XingLiu0825/YRWQI
+BugReports: https://github.com/XingLiu0825/YRWQI/issues
